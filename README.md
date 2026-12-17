@@ -4,7 +4,7 @@ Network engineer moving into cybersecurity: SOC analysis and penetration testing
 🔭 Right now
 Studying Ethical Hacking & SOC Analytics with AI (Nov 2026 – May 2027)
 Working through PortSwigger Web Security Academy and TryHackMe labs
-Writing up every lab I solve: security-writeups
+Writing up every lab I solve: [security-writeups](https://github.com/ctznford/security-writeups)
 🛠 Skills
 Networking: Cisco routing & switching (CCNA/CCNP-level coursework), OSPF, EIGRP, BGP, VLAN, STP, HSRP, GRE/IPsec, ACL, AAA (RADIUS/TACACS+) Security: OWASP Top 10, Burp Suite, Nmap, ffuf, Kali Linux, MITRE ATT&CK Systems: Windows Server (AD, DNS, DHCP), PowerShell, Linux basics Code: Python (scripting for security tasks) Labs: GNS3, EVE-NG, Packet Tracer, VMware, VirtualBox, Hyper-V
 
