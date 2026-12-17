@@ -1,4 +1,4 @@
-Hi, I'm ctznford 👋
+Hi, I'm Ruslan 👋
 Network engineer moving into cybersecurity: SOC analysis and penetration testing. Astana, Kazakhstan · English C1
 
 🔭 Right now
